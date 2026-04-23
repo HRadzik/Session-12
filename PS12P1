@@ -1,0 +1,91 @@
+#Hubert Radzik
+# 1
+nums = []
+size = int(input("Enter number of items: "))
+
+for i in range(size):
+    nums.append(int(input("Enter integer: ")))
+
+print("List:", nums)
+
+
+# 2
+nums.insert(1, 99)
+print("Insert 99:", nums)
+
+
+# 3
+for i in range(len(nums)):
+    if nums[i] == 99:
+        nums[i] = 100
+        break
+
+print("Replace 99:", nums)
+
+
+# 4
+nums2 = [500, 600, 700, 800, 900]
+nums.extend(nums2)
+print("Extend:", nums)
+
+
+# 5
+nums.remove(800)
+print("Remove 800:", nums)
+
+
+# 6
+nums.pop(2)
+print("Remove 3rd item:", nums)
+
+
+# 7
+grades = ["A", "B", "C", "A", "A", "C"]
+
+
+# 8
+print("A count:", grades.count("A"))
+
+
+# 9
+print("B index:", grades.index("B"))
+
+
+# 10
+if "F" in grades:
+    print(grades.index("F"))
+else:
+    print("F not in list")
+
+
+# 11
+nums2.clear()
+print("Clear list:", nums2)
+
+
+# 12
+del nums2
+try:
+    print(nums2)
+except:
+    print("nums2 deleted")
+
+
+# 13
+players = ["Rizzo", "Davis", "Baez", "Happ", "Bryan"]
+
+
+# 14
+players.sort()
+print("Sorted:", players)
+
+
+# 15
+players2 = players.copy()
+print("Copy:", players2)
+
+
+# 16
+players2.reverse()
+print("Players:", players)
+print("Players2:", players2)
